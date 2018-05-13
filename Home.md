@@ -48,6 +48,6 @@ Difference between awesome wiki and awesome justice y the order. Justice is supo
 * Awesome Literature
 * Awesome Languages
 * Awesome Drawing
-* Awesome Silver Screen (how to make movies, series, screen writer, etc)
-* Awesome media (series, movies, podcasts, etc)
+* Awesome Silver Screen - how to make movies, series, screen writer, video essays, etc (TV Tropes)
+* Awesome media - series, movies, podcasts, etc
 * Awesome science fiction
