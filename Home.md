@@ -33,7 +33,7 @@ Difference between awesome wiki and awesome justice is mostly the order (and sco
 * Awesome Project Management
 * Awesome Administration
 * Awesome Justice - Projects
-* [Awesome Mini-Projects](Awesome Mini Projects)
+* [Awesome Mini-Projects](Awesome-Mini-Projects)
 
 # Overlapping lists
 
