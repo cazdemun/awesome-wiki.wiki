@@ -7,25 +7,27 @@ Difference between awesome wiki and awesome justice is mostly the order (and sco
 
 # Awesome lists
 
+* [Awesome Ethereum](Awesome-Ethereum)
 * Awesome Math
 * Awesome Programming languaje
 * Awesome Programming paradigms
-* Awesome Requirements
-* Awesome Software architecture
 * Awesome Computer architecture
 * Awesome Blockchain
-* Awesome Ethereum
-* Awesome Serendipity
 * Awesome Machine learning
-* Awesome Soft Skills
-* Awesome Software Engineering
-* Awesome Project Management
 * Awesome Communities - includes chats, image boards, forums, etc
 * Awesome Events - hackathons, conferences and such
 * Awesome Economics
 * Awesome Game Theory
-* Awesome Administration
-* Awesome Justice - Projects
+
+## Complementary Topics
+
+* Awesome Requirements
+* Awesome Software architecture
+* Awesome Serendipity
+* Awesome Soft Skills
+* Awesome Software Engineering
+* Awesome Project Management
+* Awesome Administration* Awesome Justice - Projects
 
 # Overlapping lists
 
