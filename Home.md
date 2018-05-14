@@ -1,8 +1,7 @@
 # Awesome wiki
 Welcome to the awesome-wiki wiki!
 
-> every creative experience is endlessly perfectable 
->> Tom Hiddleston as Galactus
+> [Every creative experience is endlessly perfectable](https://youtu.be/6wMnEK30gDc?t=1m9s)
 
 Difference between awesome wiki and awesome justice y the order. Justice is supossed to work like a tree, Wiki is a collection of important themes.
 
