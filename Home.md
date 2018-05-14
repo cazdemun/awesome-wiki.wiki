@@ -7,7 +7,7 @@ Difference between awesome wiki and awesome justice is mostly the order (and sco
 
 # Awesome lists
 
-* [Awesome Ethereum](Awesome-Ethereum)
+* [Awesome Ethereum](Awesome-Ethereum) - Ethereum is the most important blockchain right now, so it deserves a separate list
 * Awesome Math
 * Awesome Programming languaje
 * Awesome Programming paradigms
@@ -27,7 +27,8 @@ Difference between awesome wiki and awesome justice is mostly the order (and sco
 * Awesome Soft Skills
 * Awesome Software Engineering
 * Awesome Project Management
-* Awesome Administration* Awesome Justice - Projects
+* Awesome Administration
+* Awesome Justice - Projects
 
 # Overlapping lists
 
