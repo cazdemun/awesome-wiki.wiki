@@ -54,6 +54,7 @@ Difference between awesome wiki and awesome justice is mostly the order (and sco
 ## Awesome Art
 
 * [Awesome Life](https://www.youtube.com/watch?v=fKd-07E6ses) - cheer up, Charlie
+
 Nota: Aquí también pueden ir los canales que muestran la casa de ricos
 * Awesome Music
 * Awesome Literature
