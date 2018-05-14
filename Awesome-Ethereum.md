@@ -7,7 +7,7 @@
 * [Official documentation](https://solidity.readthedocs.io/en/v0.4.23/) - I would use it mostly for reference, and even then, some code examples have far too much coments and some explanations are too verbose. Like it is trying to be a reference and a textbook at the same time.  
 
 ## Security
-* [Understanding The DAO Attack](https://www.coindesk.com/understanding-dao-hack-journalists/) - and also [this](https://www.cryptocompare.com/coins/guides/the-dao-the-hack-the-soft-fork-and-the-hard-fork/). The DAO attack was propably the most controversial attack on the Ethereum blockchain, which also showed the new risks and consequences of the smart contracts. 
+* [Understanding The DAO Attack](https://www.coindesk.com/understanding-dao-hack-journalists/) - and also [this](https://www.cryptocompare.com/coins/guides/the-dao-the-hack-the-soft-fork-and-the-hard-fork/). The DAO attack was propably the most controversial attack on the Ethereum blockchain, which also showed the dangerous risks and consequences of the new and shiny smart contract technology.
 
 Note: I'm pretty sure I saw something about solidity vulnerabilities on the official documentation
 
