@@ -22,9 +22,9 @@ Difference between awesome wiki and awesome justice is mostly the order (and sco
 * Awesome Project Management
 * Awesome Communities - includes chats, image boards, forums, etc
 * Awesome Events - hackathons, conferences and such
-* Amazing Economics
-* Amazing Game Theory
-* Amazing Administration
+* Awesome Economics
+* Awesome Game Theory
+* Awesome Administration
 * Awesome Justice - Projects
 
 # Overlapping lists
@@ -33,6 +33,7 @@ Difference between awesome wiki and awesome justice is mostly the order (and sco
 * Awesome Online Courses
 * Awesome New
 * [Awesome Reddit](https://www.reddit.com/r/AskMen/)
+* Awesome History
 
 ***
 # Awesome World
