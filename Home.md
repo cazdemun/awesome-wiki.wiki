@@ -3,21 +3,22 @@ Welcome to the awesome-wiki wiki!
 
 > [Every creative experience is endlessly perfectable](https://youtu.be/6wMnEK30gDc?t=1m9s)
 
-Difference between awesome wiki and awesome justice y the order. Justice is supossed to work like a tree, Wiki is a collection of important themes.
+Difference between awesome wiki and awesome justice is mostly the order (and scope, kinda). Justice is supossed to work like a tree, Wiki is a collection of important themes, relevant by time or interest (mine).
 
 # Awesome lists
 
-* Awesome math
-* Awesome programming languaje
-* Awesome programming paradigms
-* Awesome requirements
-* Awesome software architecture
-* Awesome computer architecture
-* Awesome blockchain
-* Awesome serendipity
-* Awesome machine learning
-* Awesome soft skills
-* Awesome software engineering
+* Awesome Math
+* Awesome Programming languaje
+* Awesome Programming paradigms
+* Awesome Requirements
+* Awesome Software architecture
+* Awesome Computer architecture
+* Awesome Blockchain
+* Awesome Ethereum
+* Awesome Serendipity
+* Awesome Machine learning
+* Awesome Soft Skills
+* Awesome Software Engineering
 * Awesome Project Management
 * Awesome Communities - includes chats, image boards, forums, etc
 * Awesome Events - hackathons, conferences and such
@@ -34,13 +35,12 @@ Difference between awesome wiki and awesome justice y the order. Justice is supo
 * [Awesome Reddit](https://www.reddit.com/r/AskMen/)
 
 ***
+# Awesome World
 
-# Awesome science
+## Awesome science
 
 * Awesome nanotechnology
 * Awesome Journals
-
-# Awesome World
 
 * Awesome Life - cheer up, Charlie
 * Awesome Music
