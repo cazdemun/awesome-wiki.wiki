@@ -42,7 +42,9 @@ Difference between awesome wiki and awesome justice is mostly the order (and sco
 * Awesome nanotechnology
 * Awesome Journals
 
-* Awesome Life - cheer up, Charlie
+## Awesome Art
+
+* [Awesome Life](https://www.youtube.com/watch?v=fKd-07E6ses) - cheer up, Charlie
 * Awesome Music
 * Awesome Literature
 * Awesome Languages
